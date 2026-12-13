@@ -63,7 +63,7 @@ export default function Home() {
     {
       title: "Physics-Informed Wellbore Flow Prediction",
       category: "Machine Learning",
-      role: "Personal research project · mentored by A. Qayibov (BEU)",
+      role: "Personal research project",
       year: "Apr 2026 · extended Oct 2026",
       badge: "R² 0.94",
       description:
@@ -71,7 +71,6 @@ export default function Home() {
       learned: [
         "A model that never saw the dead zone predicted ~700 BFPD there: extrapolation needs physics constraints, not more epochs.",
         "R² collapses when the test split has near-zero variance; I now check the split before trusting a metric.",
-        "Finding and removing time-series leakage changed the results more than any architecture choice.",
       ],
       stack: ["Python", "PyTorch", "ConvLSTM", "Pandas", "NumPy", "GitHub Actions"],
       links: [
@@ -192,28 +191,24 @@ export default function Home() {
       links: [],
     },
     {
-      title: "ZeroT: AI Cybersecurity Triage for SMEs",
+      title: "GDG Baku \"Build with AI\" Hackathon",
       category: "Hackathons",
-      role: "GDG Baku \"Build with AI\" Hackathon · Finalist",
+      role: "Finalist · team project built with AI tools",
       year: "Mar 2026",
       badge: "Finalist",
       description:
-        "Security-readiness platform for small businesses without a security team. Its threat scanner checks URLs and emails against Google Safe Browsing, PhishTank and URLScan, then uses Gemini to explain the risk in plain language.",
+        "Built a real-time URL threat checker that combines Google Safe Browsing, PhishTank and URLScan lookups with Gemini API analysis of phishing patterns.",
       learned: [
         "Combining database lookups with LLM reasoning beats either alone for phishing triage.",
         "Security tools for non-experts live or die on plain-language explanations.",
       ],
       stack: ["Next.js", "Gemini API", "Safe Browsing", "PhishTank", "URLScan", "Vercel"],
-      links: [
-        { label: "Live", href: "https://zerot.vercel.app" },
-        { label: "GitHub", href: "https://github.com/aliyev-toghrul/ZeroT" },
-      ],
+      links: [],
     },
   ];
 
   const skills = [
-    { category: "Programming", items: ["Python", "SQL", "C++", "Bash"] },
-    { category: "Familiar", items: ["Kotlin", "TypeScript", "Swift"] },
+    { category: "Programming", items: ["Python", "SQL", "C++", "Swift", "Bash"] },
     {
       category: "ML / Data",
       items: ["PyTorch", "scikit-learn", "LightGBM", "Pandas", "NumPy", "Hugging Face", "DINOv2/v3", "LLM agents", "RAG", "Leak-free validation", "Calibration"],
@@ -248,7 +243,7 @@ export default function Home() {
     {
       role: "Co-founder & Team Lead",
       org: "Academic Exchange Network (AEN)",
-      period: "2026 – Present",
+      period: "Dec 2025 – Present",
       type: "Leadership",
       bullets: [
         "Co-lead a 600+ member student tech community through Management, Development and Outreach teams.",
@@ -265,8 +260,8 @@ export default function Home() {
       ],
     },
     {
-      role: "AI Innovators Programme",
-      org: "Microsoft (remote, Türkiye)",
+      role: "AI Innovators Internship Program",
+      org: "Microsoft Turkey (remote)",
       period: "May – Aug 2026",
       type: "Certificate of completion",
       bullets: [
@@ -294,7 +289,7 @@ export default function Home() {
     },
     {
       role: "Research Contributor: Literature Reviews",
-      org: "Baku Engineering University · supervised by Artughrul Qayibov",
+      org: "Baku Engineering University",
       period: "2025 – Jun 2026",
       type: "Research · Completed",
       bullets: [
@@ -307,7 +302,7 @@ export default function Home() {
     {
       degree: "B.S. Data Science & Analytics",
       school: "BEU × INHA University — Dual Degree",
-      period: "2025 – Expected Jul 2029",
+      period: "Sep 2025 – Expected Jul 2029",
       detail:
         "GPA 93.06/100 · Full State Merit Scholarship · National university entrance exam 618.2/700 · Republican Informatics Olympiad, republic stage (2025)",
     },
@@ -315,7 +310,7 @@ export default function Home() {
 
   const certs = [
     { name: "Machine Learning Specialization", issuer: "DeepLearning.AI · Andrew Ng" },
-    { name: "AI Innovators Programme", issuer: "Microsoft · 2026" },
+    { name: "AI Innovators Internship Program", issuer: "Microsoft Turkey · Aug 2026" },
     { name: "Data Analysis with Python", issuer: "IBM / Coursera" },
     { name: "Google AI Essentials Specialization (4-course)", issuer: "Google · Mar 2026 · ID: SQNCONMLK4MR" },
     { name: "Natural Sciences & Research", issuer: "Constructor University · May 2026" },
@@ -333,7 +328,7 @@ export default function Home() {
       chip: "Neural Networks",
       image: "/blog-nn.png",
       description:
-        "A visual deep-dive into FNN, CNN, RNN/LSTM, Transformers, GNNs and Spiking Neural Networks: when to use each and why. Supervised by Artughrul Qayibov, BEU.",
+        "A visual deep-dive into FNN, CNN, RNN/LSTM, Transformers, GNNs and Spiking Neural Networks: when to use each and why.",
       link: "https://www.linkedin.com/posts/toghrul-aliyev17_ai-artificialintelligence-neuralnetworks-activity-7448614843626029057-fyPu",
     },
     {
