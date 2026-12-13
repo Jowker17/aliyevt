@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Toghrul Aliyev | ML & AI Engineer Portfolio",
   description:
-    "Portfolio of Toghrul Aliyev, an AI & Machine Learning Engineer specializing in RAG architectures, LLM integrations, deep learning modeling, and AI automation.",
+    "Portfolio of Toghrul Aliyev, ML / AI engineer and Data Science student at BEU × INHA University: computer vision research, Kaggle competitions, time-series ML, LLM agents and shipped team products.",
   icons: {
     icon: [
       { url: "/Arch_Logo.jpeg", sizes: "32x32", type: "image/jpeg" },
@@ -31,8 +31,9 @@ export const metadata: Metadata = {
     "Toğrul Əliyev",
     "AI Engineer Azerbaijan",
     "Machine Learning Engineer Baku",
-    "RAG architecture",
-    "LLM integration",
+    "Computer Vision",
+    "LLM agents",
+    "Kaggle",
     "Deep Learning",
     "Python",
     "Data Science",
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
     title: "Toghrul Aliyev | ML & AI Engineer Portfolio",
     images: ['https://github.com/aliyev-toghrul.png'],
     description:
-      "AI & Machine Learning Engineer specializing in RAG architectures, LLM integrations, and AI automation.",
+      "ML / AI engineer and Data Science student: computer vision, time-series ML, LLM agents, Kaggle competitions.",
     url: "https://toghrulaliyev.vercel.app",
     siteName: "Toghrul Aliyev Portfolio",
     type: "website",
@@ -56,10 +57,10 @@ const jsonLd = {
   "@type": "Person",
   name: "Toghrul Aliyev",
   alternateName: "Toğrul Əliyev",
-  jobTitle: "AI & Machine Learning Engineer",
+  jobTitle: "ML / AI Engineer",
   url: "https://toghrulaliyev.vercel.app",
   sameAs: [
-    "https://www.linkedin.com/in/toghrul-aliyev17",
+    "https://www.linkedin.com/in/aliyevtoghrul",
     "https://github.com/aliyev-toghrul",
     "https://www.kaggle.com/toghrulaliyev",
   ],
@@ -71,7 +72,8 @@ const jsonLd = {
     "Artificial Intelligence",
     "Machine Learning",
     "Large Language Models (LLM)",
-    "Retrieval-Augmented Generation (RAG)",
+    "Computer Vision",
+    "Time-Series Forecasting",
     "Deep Learning",
     "Python",
   ],
