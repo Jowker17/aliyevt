@@ -92,7 +92,7 @@ export default function Home() {
         "Public and private leaderboards disagree; out-of-fold CV is what I trust.",
       ],
       stack: ["PyTorch", "DINOv2", "DINOv3", "scikit-learn", "Kaggle"],
-      links: [{ label: "Kaggle", href: "https://www.kaggle.com/toghrulaliyev" }],
+      links: [{ label: "GitHub", href: "https://github.com/aliyev-toghrul/rsna-knee-abnormality" }, { label: "Kaggle", href: "https://www.kaggle.com/toghrulaliyev" }],
     },
     {
       title: "Gemma 4 Developer Agent",
@@ -108,7 +108,7 @@ export default function Home() {
         "Paired A/B runs on the same tasks separate real gains from luck.",
       ],
       stack: ["Python", "Gemma 4", "LLM agents", "Prompt evaluation"],
-      links: [{ label: "Kaggle", href: "https://www.kaggle.com/toghrulaliyev" }],
+      links: [{ label: "GitHub", href: "https://github.com/aliyev-toghrul/gemma4-developer-agent" }, { label: "Kaggle", href: "https://www.kaggle.com/toghrulaliyev" }],
     },
     {
       title: "ADY DataRace: Train Occupancy Forecasting",
@@ -124,7 +124,7 @@ export default function Home() {
         "Champion–challenger rules stop you from shipping public-leaderboard noise.",
       ],
       stack: ["Python", "LightGBM", "Pandas", "pytest", "uv"],
-      links: [],
+      links: [{ label: "GitHub", href: "https://github.com/aliyev-toghrul/ady-datarace-occupancy" }],
     },
     {
       title: "ZeroShock: Travel & Relocation Companion",
@@ -285,15 +285,6 @@ export default function Home() {
       type: "Volunteer · Completed",
       bullets: [
         "Translated computer science content (JavaScript courses) into Azerbaijani so Azerbaijani speakers can learn programming in their own language.",
-      ],
-    },
-    {
-      role: "Research Contributor: Literature Reviews",
-      org: "Baku Engineering University",
-      period: "2025 – Jun 2026",
-      type: "Research · Completed",
-      bullets: [
-        "Wrote two supervised literature reviews, on neural network architectures and on meta-heuristic multi-agent decision-making, published on LinkedIn.",
       ],
     },
   ];
